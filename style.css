@@ -1,0 +1,88 @@
+/* Reset & base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Header */
+.header {
+    background: #0056b3;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header nav a {
+    margin-left: 15px;
+    color: white;
+    text-decoration: none;
+}
+.header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+    background: #f1f1f1;
+    text-align: center;
+    padding: 60px 20px;
+}
+.hero h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+.btn {
+    display: inline-block;
+    background: #28a745;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+.course-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.course-card {
+    background: #e7e7e7;
+    padding: 20px;
+    border-radius: 8px;
+    width: 200px;
+}
+
+/* Contact */
+.contact form input,
+.contact form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+}
+.contact form button {
+    padding: 10px 20px;
+    background: #0056b3;
+    color: white;
+    border: none;
+}
+
+/* Footer */
+.footer {
+    background: #333;
+    color: white;
+    padding: 15px 20px;
+}
